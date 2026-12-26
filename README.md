@@ -1,16 +1,18 @@
-## Hi there 👋
+# GrowthFixy
 
-<!--
-**growthfixy/growthfixy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder notes from GrowthFixy — an agency-replacement growth vault for founders who cannot hire a growth agency.
 
-Here are some ideas to get you started:
+- 1,000 fixes in 100 vaults
+- 56 free tools
+- 70 agent installs
+- Channels: SEO, ads, Reddit, X, AEO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Weekly checklist I actually run
+
+1. Improve one page for a query with buying intent.
+2. Post one useful teardown with real numbers where buyers already are.
+3. Remove one signup/checkout friction.
+4. Score channels on intent, speed to signal, and unfair advantage. Do the top two for 30 days.
+5. Stop one thing that produced activity but no signal in 14 days.
+
+Site: https://growthfixy.com — $79 founding lifetime for the first 100, then $149.
